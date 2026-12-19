@@ -1,0 +1,36 @@
+/* Yasal sayfalar (gizlilik, kullanım koşulları, lisanslar): okunaklı tek sütun, sitenin renkleri. */
+@import url('site.css');
+
+.gz-top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  padding: 12px max(20px, calc((100% - 820px) / 2)); background: rgba(22, 17, 11, .9); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(246, 196, 83, .14); }
+.gz-brand { display: flex; align-items: center; gap: 10px; color: var(--text); }
+.gz-brand:hover { text-decoration: none; }
+.gz-brand img { border-radius: 9px; }
+.gz-brand span { display: flex; flex-direction: column; line-height: 1.1; }
+.gz-brand b { font-family: 'Cinzel', serif; font-size: 18px; color: var(--gold); }
+.gz-brand small { font-size: 11px; color: var(--muted); letter-spacing: 1.5px; text-transform: uppercase; }
+.gz-home { font-weight: 800; font-size: 15px; }
+
+body.gz main { max-width: 820px; padding: 36px 20px 60px; }
+body.gz h1 { font-size: clamp(28px, 5vw, 38px); color: var(--gold); }
+.gz-app { margin: 6px 0 22px; color: var(--muted); font-weight: 800; }
+.gz-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 26px; }
+.gz-meta div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.gz-meta dt { font-size: 12px; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ember); }
+.gz-meta dd { margin: 4px 0 0; font-weight: 700; overflow-wrap: anywhere; }
+.gz-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; }
+.gz-nav a { padding: 6px 14px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); font-weight: 800; font-size: 14px; }
+.gz-nav a:hover { text-decoration: none; color: var(--gold); border-color: var(--gold2); }
+.gz-nav a.on { color: #2a1b05; background: var(--gold); border-color: var(--gold); }
+body.gz h2 { font-size: 24px; color: var(--gold); margin: 40px 0 6px; padding-top: 26px; border-top: 1px solid var(--line); }
+body.gz h3 { font-family: 'Nunito', sans-serif; font-weight: 900; font-size: 18px; color: var(--text); margin: 24px 0 6px; }
+body.gz p, body.gz li { color: #e4d8c0; text-align: justify; hyphens: auto; }
+body.gz li { margin: 6px 0; }
+body.gz b { color: var(--text); }
+.gz-table { overflow-x: auto; margin: 12px 0; }
+.gz-table table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.gz-table th, .gz-table td { padding: 9px 12px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.gz-table th { background: #3b2a14; color: var(--gold); }
+.gz-en { font-size: 14px; color: var(--muted); }
+.gz-foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+@media (max-width: 600px) { .gz-meta { grid-template-columns: 1fr; } body.gz p, body.gz li { text-align: left; } }
